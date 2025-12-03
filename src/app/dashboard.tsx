@@ -76,7 +76,7 @@ export default function Dashboard() {
       {/* Histórico */}
       <View style={styles.sectionHeader}>
         <Text style={styles.sectionTitle}>Histórico</Text>
-        <TouchableOpacity onPress={() => router.navigate("/categories")}>
+        <TouchableOpacity onPress={() => router.navigate("/(tabs)/categories")}>
           <Text style={styles.seeMore}>Ver mais</Text>
         </TouchableOpacity>
       </View>
@@ -94,7 +94,7 @@ export default function Dashboard() {
       {/* Destaques */}
       <View style={styles.sectionHeader}>
         <Text style={styles.sectionTitle}>Destaques</Text>
-        <TouchableOpacity onPress={() => router.navigate("/categories")}>
+        <TouchableOpacity onPress={() => router.navigate("/(tabs)/categories")}>
           <Text style={styles.seeMore}>Ver mais</Text>
         </TouchableOpacity>
       </View>

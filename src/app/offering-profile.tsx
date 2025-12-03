@@ -31,7 +31,7 @@ export default function OfferingProfile() {
 
     try {
       const response = await fetch(
-        "https://api-pridecare.com/api-appplus/check_favorite_product_service.php",
+        "http://appplustecnologi1.hospedagemdesites.ws/api-routes/check_favorite_product_service.php",
         {
           method: "POST",
           headers: {
@@ -69,7 +69,7 @@ export default function OfferingProfile() {
       formData.append("id", String(id));
 
       const response = await fetch(
-        "https://api-pridecare.com/api-appplus/get_offering_by_id.php",
+        "http://appplustecnologi1.hospedagemdesites.ws/api-routes/get_offering_by_id.php",
         {
           method: "POST",
           body: formData,
@@ -96,7 +96,7 @@ export default function OfferingProfile() {
 
     try {
       const response = await fetch(
-        "https://api-pridecare.com/api-appplus/toggle_favorite_product_service.php",
+        "http://appplustecnologi1.hospedagemdesites.ws/api-routes/toggle_favorite_product_service.php",
         {
           method: "POST",
           headers: {

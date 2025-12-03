@@ -41,7 +41,7 @@ export const useOfferingStore = create<OfferingState>()(
         set({ loading: true, error: null });
         try {
           const res = await fetch(
-            `https://api-pridecare.com/api-appplus/get_products_services_by_category.php?category=${slug}`
+            `http://appplustecnologi1.hospedagemdesites.ws/api-routes/get_products_services_by_category.php?category=${slug}`
           );
           const json = await res.json();
           if (json.status === "success") {
@@ -60,7 +60,7 @@ export const useOfferingStore = create<OfferingState>()(
         set({ loading: true, error: null });
         try {
           const res = await fetch(
-            `https://api-pridecare.com/api-appplus/get_products_services.php`
+            `http://appplustecnologi1.hospedagemdesites.ws/api-routes/get_products_services.php`
           );
           const json = await res.json();
           if (json.status === "success") {
@@ -79,7 +79,7 @@ export const useOfferingStore = create<OfferingState>()(
         set({ loading: true, error: null });
         try {
           const res = await fetch(
-            `https://api-pridecare.com/api-appplus/get_favorite_products_services.php`,
+            `http://appplustecnologi1.hospedagemdesites.ws/api-routes/get_favorite_products_services.php`,
             {
               method: "POST",
               headers: {

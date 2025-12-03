@@ -40,6 +40,11 @@ export default function Login() {
         Alert.alert("Login realizado com sucesso!");
 
         Keyboard.dismiss();
+        
+        // Navega para dashboard após sucesso
+        setTimeout(() => {
+          router.replace("/categories");
+        }, 500);
       } else {
         Alert.alert("Erro", result.message || "Usuário ou senha inválidos");
       }

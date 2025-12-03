@@ -146,7 +146,7 @@ export default function Profile() {
                 onPress={async () => {
                   try {
                     const response = await fetch(
-                      "https://api-pridecare.com/api-appplus/set_role_vendor.php",
+                      "http://appplustecnologi1.hospedagemdesites.ws/api-routes/set_role_vendor.php",
                       {
                         method: "POST",
                         headers: {

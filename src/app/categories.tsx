@@ -74,8 +74,6 @@ export default function Categories() {
               <View key={index} style={styles.historyItem}></View>
             ))}
         </ScrollView>
-
-        
         <ScrollView
           contentContainerStyle={styles.categoriesContainer}
           showsVerticalScrollIndicator={false}

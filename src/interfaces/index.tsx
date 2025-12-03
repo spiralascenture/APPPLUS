@@ -3,11 +3,11 @@ export type User = {
   nome: string;
   sobrenome: string;
   email: string;
-  phone: string;
-  pronouns: string;
+  phone?: string;
+  pronouns?: string;
   role?: "vendor" | "regular" | "admin";
   avatarUrl?: string;
-  loginAt: string;
+  loginAt?: string;
 };
 
 export interface Offering {

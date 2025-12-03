@@ -14,7 +14,7 @@ import {
 import { router } from "expo-router";
 
 // URL da sua API
-const API_URL = "https://webftp.locaweb.com.br/view/public_html/api-routes/login.php";
+const API_URL = "http://appplustecnologi1.hospedagemdesites.ws/api-routes/register.php";
 
 type InputConfig = {
   name: keyof FormData;
@@ -84,8 +84,10 @@ export default function ProfileForm() {
       const result = await response.json();
 
       if (response.ok) {
-        Alert.alert("Sucesso", result.message);
-        router.navigate("/");
+        Alert.alert("Sucesso", "Cadastro realizado! Você será redirecionado para o login.");
+        setTimeout(() => {
+          router.replace("/login");
+        }, 1500);
       } else {
         Alert.alert("Erro", result.message || "Erro ao cadastrar");
       }
