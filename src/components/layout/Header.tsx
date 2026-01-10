@@ -10,7 +10,6 @@ import React from "react";
 export default function Header() {
   const { logout } = useAuthStore();
   const { getIconColor, navigateWithKeyboardDismiss } = useNavigationHelpers();
-
   return (
     <View style={layoutStyles.layoutBar}>
       <MenusIconButton
@@ -25,7 +24,6 @@ export default function Header() {
     </View>
   );
 }
-
 const styles = StyleSheet.create({
   containerView: {
     flex: 1,
