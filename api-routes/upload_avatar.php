@@ -32,7 +32,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     }
 
     if (move_uploaded_file($_FILES["avatar"]["tmp_name"], $targetFile)) {
-        $url = "https://api-pridecare.com/api-appplus/uploads/" . $fileName;
+        $url = "http://appplustecnologi1.hospedagemdesites.ws/api-routes/uploads/" . $fileName;
 
         // Atualiza o banco
         $stmt = $pdo->prepare("UPDATE users SET avatar_url = :url WHERE id = :id");

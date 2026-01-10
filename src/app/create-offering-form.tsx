@@ -97,7 +97,7 @@ export default function CreateOfferingForm() {
       formData.append("longitude", String(longitude));
 
       const response = await fetch(
-        "https://api-pridecare.com/api-appplus/create_offering.php",
+        "http://appplustecnologi1.hospedagemdesites.ws/api-routes/create_offering.php",
         {
           method: "POST",
           body: formData,

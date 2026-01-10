@@ -29,7 +29,7 @@ export default function VendorPanel() {
       formData.append("user_id", String(user?.id));
 
       const response = await fetch(
-        "https://api-pridecare.com/api-appplus/get_offerings_by_user.php",
+        "http://appplustecnologi1.hospedagemdesites.ws/api-routes/get_offerings_by_user.php",
         {
           method: "POST",
           body: formData,

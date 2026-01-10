@@ -55,30 +55,11 @@ export default function Profile() {
                 );
               }}
             />
-          <Button
-            title="Saved"
-            onPress={() => router.navigate("/categories")}
-            backgroundColor="#93BCB3"
-          />
+        
           <Button
             title="Serviços e Produtos"
-            onPress={() => router.navigate("/")}
+            onPress={() => router.navigate("/categories")}
             backgroundColor="#0097B2"
-          />
-          <Button
-            title="Chat"
-            onPress={() => router.navigate("/")}
-            backgroundColor="#D25D42"
-          />
-          <Button
-            title="Configurações"
-            onPress={() => router.navigate("/")}
-            backgroundColor="#825858"
-          />
-          <Button
-            title="Alterar cor"
-            onPress={() => router.navigate("/")}
-            backgroundColor="#93BCB3"
           />
 
           {user?.role === "vendor" && (
@@ -146,7 +127,7 @@ export default function Profile() {
                 onPress={async () => {
                   try {
                     const response = await fetch(
-                      "https://api-pridecare.com/api-appplus/set_role_vendor.php",
+                      "http://appplustecnologi1.hospedagemdesites.ws/api-routes/set_role_vendor.php",
                       {
                         method: "POST",
                         headers: {

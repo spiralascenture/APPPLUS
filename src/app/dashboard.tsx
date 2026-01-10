@@ -72,11 +72,14 @@ export default function Dashboard() {
 
       {/* Mural */}
       <View style={styles.mural}></View>
+       <TouchableOpacity onPress={() => router.navigate("/favoritesPage")}>
+          <Text style={styles.seeMore}>Meus Favoritos</Text>
+        </TouchableOpacity>
 
       {/* Histórico */}
       <View style={styles.sectionHeader}>
         <Text style={styles.sectionTitle}>Histórico</Text>
-        <TouchableOpacity onPress={() => router.navigate("/categories")}>
+        <TouchableOpacity >
           <Text style={styles.seeMore}>Ver mais</Text>
         </TouchableOpacity>
       </View>
@@ -94,7 +97,7 @@ export default function Dashboard() {
       {/* Destaques */}
       <View style={styles.sectionHeader}>
         <Text style={styles.sectionTitle}>Destaques</Text>
-        <TouchableOpacity onPress={() => router.navigate("/categories")}>
+        <TouchableOpacity onPress={() => router.navigate("/emphasis")}>
           <Text style={styles.seeMore}>Ver mais</Text>
         </TouchableOpacity>
       </View>

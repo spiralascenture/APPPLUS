@@ -13,7 +13,7 @@ import Input from "@/components/input";
 import { AntDesign, MaterialIcons } from "@expo/vector-icons";
 import { router } from "expo-router";
 import { useAuthStore } from "@/stores/useAuthStore";
-import { Image } from "react-native";
+
 
 const API_URL = "http://appplustecnologi1.hospedagemdesites.ws/api-routes/login.php";
 
@@ -25,6 +25,7 @@ export default function Login() {
   const { login } = useAuthStore();
 
   const handleLogin = async () => {
+    console.log("Tentando logar com:");
     try {
       const response = await fetch(API_URL, {
         method: "POST",
@@ -94,7 +95,8 @@ export default function Login() {
           textColor="#5c00ba"
           onPress={() => router.navigate("/register")}
         />
-        <Button title="Entrar" onPress={handleLogin} />
+        <Button title="Entrar" //onPress={handleLogin}//
+         onPress={() => router.navigate("/dashboard")} />
       </View>
     </LinearGradient>
   );

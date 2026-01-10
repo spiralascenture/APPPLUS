@@ -164,7 +164,7 @@ export default function ProfileForm() {
 
     try {
       const response = await fetch(
-        "https://api-pridecare.com/api-appplus/upload_avatar.php",
+        "http://appplustecnologi1.hospedagemdesites.ws/api-routes/upload_avatar.php",
         {
           method: "POST",
           body: formData,
